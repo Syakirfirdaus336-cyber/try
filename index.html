@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Syakir — Technologist. Selected work across software, interactive systems, and connected technology.">
+  <meta name="theme-color" content="#000000">
+  <title>Syakir — Technologist</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ffff00'/%3E%3Cpath d='M18 16h28v8H27v7h16v8H27v9h19v8H18z' fill='%23000'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand link-fill" href="#top" aria-label="Syakir, back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        SYAKIR <span class="brand-role">/ TECHNOLOGIST</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span class="menu-toggle-label">MENU</span>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- EDIT LATER: Your main name, title, short introduction, and availability are here. -->
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-topline mono-meta">
+        <span>INDEPENDENT TECHNOLOGIST</span>
+        <span class="availability"><i aria-hidden="true"></i> OPEN TO SELECT PROJECTS</span>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-title-block">
+          <h1 id="hero-title"><span class="hero-first-name">SYAKIR</span><span class="hero-role">TECHNOLOGIST</span></h1>
+          <svg class="asterisk-mark" viewBox="0 0 80 80" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="7" stroke-linecap="square"><path d="M40 5v70M5 40h70M15 15l50 50M65 15L15 65"/></g>
+          </svg>
+        </div>
+
+        <div class="hero-intro">
+          <p class="hero-lead">I turn ambitious ideas into working technology — across software, interactive experiences, and connected systems.</p>
+          <p class="hero-subcopy">Equal parts prototype, experiment, and useful product. This is a selection of directions I like to explore.</p>
+          <a class="primary-cta" href="#work"><span>Explore selected work</span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <div class="signal-stage" id="signal-stage">
+        <svg class="signal-fallback" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true">
+          <g fill="none" stroke="#393939" stroke-width="1">
+            <path d="M0 30H1200M0 60H1200M0 90H1200M0 120H1200M0 150H1200M0 180H1200M0 210H1200"/>
+            <path d="M80 0V240M200 0V240M320 0V240M440 0V240M560 0V240M680 0V240M800 0V240M920 0V240M1040 0V240"/>
+          </g>
+          <path d="M0 145L100 132L170 164L260 90L335 126L420 56L510 150L600 118L710 160L800 68L890 126L990 86L1100 142L1200 110" fill="none" stroke="#ffff00" stroke-width="2"/>
+        </svg>
+        <canvas id="signal-canvas" aria-hidden="true"></canvas>
+        <div class="signal-overlay mono-meta" aria-hidden="true">
+          <span>FIG. 00 — LIVE SIGNAL FIELD</span>
+          <span id="signal-readout">X 064.0 / Y 048.0</span>
+        </div>
+      </div>
+
+      <div class="hero-foot mono-meta">
+        <span>SOFTWARE · INTERACTION · SYSTEMS</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+      </div>
+    </section>
+
+    <!-- EDIT LATER: Replace project titles, descriptions, and tags with your own work. Case study details are in src/main.js. -->
+    <section class="work-section section-shell section-pad" id="work" aria-labelledby="work-title">
+      <div class="section-heading-row">
+        <div>
+          <p class="section-label mono-meta">SELECTED WORK / SAMPLE PROJECT INDEX</p>
+          <h2 id="work-title">Things worth building.</h2>
+        </div>
+        <p class="section-intro">Four project directions across the kind of technology I enjoy exploring. Open any project to see the thinking behind it.</p>
+      </div>
+
+      <div class="work-toolbar">
+        <div class="filter-bar" role="group" aria-label="Filter projects by discipline">
+          <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-button" data-filter="software" aria-pressed="false">Software</button>
+          <button type="button" class="filter-button" data-filter="interactive" aria-pressed="false">Interactive</button>
+          <button type="button" class="filter-button" data-filter="systems" aria-pressed="false">Systems</button>
+        </div>
+        <p class="project-count mono-meta" id="project-count" aria-live="polite">04 / 04 PROJECTS</p>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <article class="project project-atlas" data-categories="software systems" data-project-card="atlas">
+          <div class="project-bar mono-meta"><span>001 / DATA &amp; INTERFACE</span><span>2026</span></div>
+          <div class="project-art art-atlas" aria-hidden="true">
+            <svg class="project-art-inner" viewBox="0 0 800 500" role="presentation">
+              <defs><pattern id="atlas-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#393939" stroke-width="1"/></pattern></defs>
+              <rect width="800" height="500" fill="#171717"/><rect x="28" y="28" width="744" height="444" fill="url(#atlas-grid)" stroke="#545454"/>
+              <g fill="none" stroke="#a0a0a0" stroke-width="1.5" opacity=".75"><path d="M28 390C130 380 135 280 230 300S360 185 450 225 595 105 772 115"/><path d="M28 420C130 420 180 360 270 370S390 290 470 310 640 240 772 250"/></g>
+              <path d="M28 360L110 350L168 250L250 285L335 155L420 210L505 98L590 168L680 76L772 92" fill="none" stroke="#ffff00" stroke-width="4"/>
+              <g fill="#ffff00"><circle cx="168" cy="250" r="7"/><circle cx="335" cy="155" r="7"/><circle cx="505" cy="98" r="7"/><circle cx="680" cy="76" r="7"/></g>
+              <g font-family="IBM Plex Mono, monospace" font-size="16" fill="#ebebeb"><text x="48" y="62">SIGNAL / LIVE TELEMETRY</text><text x="48" y="446">12,480 DATA POINTS</text><text x="595" y="446" fill="#ffff00">STREAM: ACTIVE</text></g>
+            </svg>
+          </div>
+          <div class="project-copy">
+            <div><h3>Signal Atlas</h3><p>A live telemetry explorer that turns dense sensor streams into something you can question, filter, and understand at a glance.</p></div>
+            <div class="project-bottom"><span class="tech-list">Python · WebGL · MQTT</span><button type="button" class="text-action project-open" data-project="atlas" aria-label="View Signal Atlas project details">View project <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </article>
+
+        <article class="project project-fieldnote" data-categories="software interactive" data-project-card="fieldnote">
+          <div class="project-bar mono-meta"><span>002 / CREATIVE TOOL</span><span>2025</span></div>
+          <div class="project-art art-fieldnote" aria-hidden="true">
+            <svg class="project-art-inner" viewBox="0 0 600 560" role="presentation">
+              <rect width="600" height="560" fill="#1f1f1f"/>
+              <g stroke="#393939"><path d="M0 100H600M0 200H600M0 300H600M0 400H600M100 0V560M200 0V560M300 0V560M400 0V560M500 0V560"/></g>
+              <path d="M30 280L45 280L54 220L63 350L74 170L85 390L98 245L110 310L122 125L135 430L148 210L160 330L175 275L190 280L205 195L218 370L232 90L245 455L260 180L273 345L288 255L305 280L320 220L332 335L348 155L360 405L376 195L390 330L405 265L425 280L440 240L455 320L470 190L485 370L500 260L515 280L570 280" fill="none" stroke="#ffff00" stroke-width="3"/>
+              <circle cx="232" cy="90" r="22" fill="#ffff00"/><path d="M232 80v20M227 90h10" stroke="#000" stroke-width="3"/>
+              <text x="30" y="55" font-family="IBM Plex Mono, monospace" font-size="18" fill="#ebebeb">FIELDNOTE / REC 04</text>
+              <text x="30" y="520" font-family="IBM Plex Mono, monospace" font-size="26" fill="#ffff00">00:04:18:26</text>
+            </svg>
+          </div>
+          <div class="project-copy">
+            <h3>Fieldnote</h3>
+            <p>An offline-first sound recorder built for researchers and makers collecting ideas away from a desk.</p>
+            <div class="project-bottom"><span class="tech-list">TypeScript · Web Audio</span><button type="button" class="text-action project-open" data-project="fieldnote" aria-label="View Fieldnote project details">View project <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </article>
+
+        <article class="project project-lumen" data-categories="interactive systems" data-project-card="lumen">
+          <div class="project-bar mono-meta"><span>003 / PHYSICAL COMPUTING</span><span>2025</span></div>
+          <div class="project-art art-lumen" aria-hidden="true">
+            <svg class="project-art-inner" viewBox="0 0 720 480" role="presentation">
+              <rect width="720" height="480" fill="#141414"/>
+              <g fill="none" stroke="#545454" stroke-width="1.2">
+                <path d="M80 350L360 120L640 350L360 455Z"/><path d="M125 365L360 170L595 365L360 430Z"/><path d="M175 380L360 215L545 380L360 410Z"/>
+                <path d="M360 120V30M640 350V235M80 350V235M360 455V310"/><path d="M220 237L500 422M155 290L435 445M500 237L220 422M565 290L285 445"/>
+              </g>
+              <g fill="#ffff00"><circle cx="360" cy="120" r="7"/><circle cx="220" cy="237" r="5"/><circle cx="500" cy="237" r="5"/><circle cx="155" cy="290" r="5"/><circle cx="565" cy="290" r="5"/><circle cx="360" cy="350" r="11"/></g>
+              <circle cx="360" cy="350" r="72" fill="none" stroke="#ffff00" stroke-width="1" stroke-dasharray="5 8"/>
+              <text x="28" y="44" font-family="IBM Plex Mono, monospace" font-size="16" fill="#ebebeb">LUMEN GRID / INPUT: GESTURE</text>
+            </svg>
+          </div>
+          <div class="project-copy">
+            <h3>Lumen Grid</h3>
+            <p>A responsive light installation where movement in a room becomes colour, rhythm, and distributed motion.</p>
+            <div class="project-bottom"><span class="tech-list">Arduino · C++ · TouchDesigner</span><button type="button" class="text-action project-open" data-project="lumen" aria-label="View Lumen Grid project details">View project <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </article>
+
+        <article class="project project-route" data-categories="software systems" data-project-card="route">
+          <div class="project-bar mono-meta"><span>004 / APPLIED INTELLIGENCE</span><span>2026</span></div>
+          <div class="project-art art-route" aria-hidden="true">
+            <svg class="project-art-inner" viewBox="0 0 800 500" role="presentation">
+              <rect width="800" height="500" fill="#1f1f1f"/>
+              <g fill="none" stroke="#545454" stroke-width="1"><path d="M40 80L180 170L320 90L460 160L610 70L760 150M40 360L190 290L330 390L500 310L650 390L760 330M180 170L190 290M320 90L330 390M460 160L500 310M610 70L650 390M180 170L460 160M190 290L330 390M330 390L650 390"/></g>
+              <path d="M40 360L180 170L320 90L460 160L610 70L760 150" fill="none" stroke="#ffff00" stroke-width="4"/>
+              <g fill="#1f1f1f" stroke="#ebebeb" stroke-width="2"><circle cx="180" cy="170" r="10"/><circle cx="320" cy="90" r="10"/><circle cx="460" cy="160" r="10"/><circle cx="610" cy="70" r="10"/></g>
+              <g fill="#ffff00"><circle cx="40" cy="360" r="12"/><circle cx="760" cy="150" r="12"/></g>
+              <rect x="42" y="38" width="210" height="32" fill="#ffff00"/><text x="54" y="60" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="600" fill="#000">OPTIMAL ROUTE / 94.2</text>
+              <text x="42" y="458" font-family="IBM Plex Mono, monospace" font-size="15" fill="#a0a0a0">48 NODES · 12 CONSTRAINTS</text>
+            </svg>
+          </div>
+          <div class="project-copy">
+            <div><h3>Route Zero</h3><p>A decision-support dashboard that balances time, energy, and real-world constraints — without hiding the trade-offs.</p></div>
+            <div class="project-bottom"><span class="tech-list">Python · Optimization · Maps</span><button type="button" class="text-action project-open" data-project="route" aria-label="View Route Zero project details">View project <span aria-hidden="true">↗</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDIT LATER: Your own skills and tools belong in the four rows below. -->
+    <section class="skills-section section-shell section-pad" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading-row skills-heading">
+        <div><p class="section-label mono-meta">CAPABILITIES / TOOLBOX</p><h2 id="skills-title">From signal to shipped.</h2></div>
+        <p class="section-intro">I like teams and projects where code, design, and physical systems overlap.</p>
+      </div>
+
+      <div class="skills-list">
+        <div class="skill-row"><h3>Software &amp; interfaces</h3><p>Useful, responsive tools with clear interaction and solid engineering underneath.</p><p class="skill-tags">TypeScript · React · Python · Node.js · REST APIs</p></div>
+        <div class="skill-row"><h3>Creative technology</h3><p>Interactive visuals, sound, motion, and playful interfaces for unusual ideas.</p><p class="skill-tags">WebGL · Canvas · Web Audio · TouchDesigner · Shaders</p></div>
+        <div class="skill-row"><h3>Connected systems</h3><p>Rapid prototypes that connect sensors, microcontrollers, and real-time data.</p><p class="skill-tags">Arduino · ESP32 · MQTT · Sensors · Prototyping</p></div>
+        <div class="skill-row"><h3>Data &amp; intelligence</h3><p>Practical machine learning and data pipelines with explainable outcomes.</p><p class="skill-tags">PyTorch · scikit-learn · Data visualisation · LLM workflows</p></div>
+      </div>
+    </section>
+
+    <!-- EDIT LATER: Replace this about copy with your personal story. -->
+    <section class="about-section section-shell section-pad" id="about" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div>
+          <p class="section-label mono-meta">ABOUT / WORKING STYLE</p>
+          <h2 id="about-title">Curious by default.<br>Practical on purpose.</h2>
+        </div>
+        <div class="about-copy">
+          <p class="about-lead">I’m Syakir, a technologist interested in how digital ideas become tangible, useful things.</p>
+          <p>My approach starts small: understand the problem, build the smallest convincing prototype, and learn from real behaviour. Then I refine the details that make technology feel clear, fast, and human.</p>
+          <details class="process-details">
+            <summary>How I approach a project <span aria-hidden="true">+</span></summary>
+            <ol>
+              <li><strong>Frame the signal.</strong> Define the user, the constraint, and what “working” really means.</li>
+              <li><strong>Build to learn.</strong> Make an honest prototype early and put it in front of people.</li>
+              <li><strong>Refine with intent.</strong> Keep what creates value, remove what only adds noise.</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDIT LATER: Dummy contact details are here. Replace the email and profile URLs with your real ones. -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-shell contact-inner">
+        <div class="contact-top mono-meta"><span>NEXT SIGNAL</span><span>CONTACT / AVAILABLE FOR CONVERSATIONS</span></div>
+        <h2 id="contact-title">Have an idea?<br><span>Let’s make it work.</span></h2>
+        <div class="contact-actions">
+          <a class="contact-email" href="mailto:syakir@example.com">syakir@example.com</a>
+          <button class="copy-email" id="copy-email" type="button" data-email="syakir@example.com">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="1"/><path d="M16 8V5H5v11h3"/></svg>
+            Copy email
+          </button>
+        </div>
+        <div class="contact-links mono-meta">
+          <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="https://codepen.io/" target="_blank" rel="noreferrer">CodePen ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell mono-meta">
+    <span>© <span id="current-year">2026</span> SYAKIR</span>
+    <span>DESIGNED FOR CURIOSITY</span>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="modal-title">
+    <div class="dialog-shell">
+      <div class="dialog-bar mono-meta"><span id="modal-kicker">PROJECT</span><button class="dialog-close" id="dialog-close" type="button" aria-label="Close project details">Close <span aria-hidden="true">×</span></button></div>
+      <div class="dialog-visual" id="modal-visual" aria-hidden="true"></div>
+      <div class="dialog-content">
+        <h2 id="modal-title">Project title</h2>
+        <p class="modal-summary" id="modal-summary"></p>
+        <div class="modal-details">
+          <div><h3>The idea</h3><p id="modal-idea"></p></div>
+          <div><h3>What I’d build</h3><ul id="modal-build"></ul></div>
+        </div>
+        <div class="modal-stack"><span class="mono-meta">CORE STACK</span><p id="modal-stack"></p></div>
+        <a class="dialog-contact-link" href="#contact" id="modal-contact-link">Discuss a similar project <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast mono-meta" id="toast" role="status" aria-live="polite">Email address copied</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
